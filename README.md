@@ -13,7 +13,7 @@
 
 ## 🚀 Sobre mim
 
-Sou desenvolvedor em formação, fazendo transição de carreira do transporte para a Engenharia de Software. Acredito que consistência e aprendizado contínuo constroem qualquer trajetória — e estou provando isso todos os dias.
+Sou formado em Engenharia de Software. Acredito que consistência e aprendizado contínuo constroem qualquer trajetória — e estou provando isso todos os dias.
 
 - 🎓 **Formação**: Técnico em Informática (SENAI) + Engenharia de Software (UniCesumar - cursando)
 - 🔧 **Stack atual**: Python · Django · Flask · PostgreSQL · SQLite · HTML/CSS · JavaScript
