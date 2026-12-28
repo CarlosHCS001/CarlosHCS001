@@ -4,7 +4,7 @@
 ### Desenvolvedor Full-Stack em formação | De taxista a Engenheiro de Software
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-henrique-conceição-soares-5692281b4/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:henriquechcs14@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white).]
 [![GitHub followers](https://img.shields.io/github/followers/CarlosHCS001?style=for-the-badge&logo=github)](https://github.com/CarlosHCS001)
 
 </div>
@@ -20,7 +20,7 @@ Sou formado em Engenharia de Software. Acredito que consistência e aprendizado 
 - 📚 **Estudando agora**: React · Docker · Testes automatizados · CI/CD
 - 🌍 **Localização**: Guarulhos, São Paulo — Brasil
 - 💼 **Buscando**: Oportunidade como Desenvolvedor Júnior (Backend/Full-Stack/QA)
-- 📬 **Contato**: henriquechcs14@gmail.com
+- 📬 **Contato**: 
 
 ---
 
